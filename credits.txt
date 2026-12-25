@@ -1,0 +1,51 @@
+Map and route © OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/copyright
+The derived database is available at /town.json under the same licence.
+
+Terrain /terrain.json adapted from Assmann et al., EcoDes-DK15, dtm_10m
+https://doi.org/10.5281/zenodo.5752926 (CC BY 4.0).
+2014–15 national Danish DHM/Terræn aggregated to 10 m means, cropped,
+resampled to local grid and converted from centimetres to metres DVR90.
+https://essd.copernicus.org/articles/14/823/2022/
+
+Roof outlines /buildings.json, vegetation and boundaries /planting.json
+and junctions /junctions.json and estimated main road widths adapted
+from @geodanmark, CC BY 4.0.
+https://www.geodanmark.dk/home/vejledninger/vilkaar-for-data-anvendelse/
+Via Geoinfo, GeoDanmark Vektor Bygning, retrieved 2026-12-24.
+https://www.arcgis.com/home/item.html?id=d90c89b69cb34502855c4fa473d668c0
+Filtered, translated to local coordinates, selected roof elevations estimated.
+GeoDanmark Vektor via Geoinfo, retrieved 2026-12-24, clipped to the study area.
+Træ https://www.arcgis.com/home/item.html?id=9851069a3b564d169490874461ad7b0b
+Trægruppe https://www.arcgis.com/home/item.html?id=3b0679f94f1246e29f69bcdbb00d5355
+Skov https://www.arcgis.com/home/item.html?id=f03638d81e9a4737a45ceb7bb134318e
+Hegn https://www.arcgis.com/home/item.html?id=298f6330acc34bb98d867fa4bd50be6a
+Vejkant https://www.arcgis.com/home/item.html?id=e6dd64a445dd4ceabf4ad26c0ae98da0
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Local materials and sky from Poly Haven, CC0 https://polyhaven.com/license
+https://polyhaven.com/a/asphalt_01
+https://polyhaven.com/a/leafy_grass
+https://polyhaven.com/a/gravelly_sand
+https://polyhaven.com/a/red_brick
+https://polyhaven.com/a/roof_tiles
+https://polyhaven.com/a/white_plaster_02
+https://polyhaven.com/a/weathered_brown_planks
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+
+Skuldelev Kirke is an original, approximate reconstruction. References
+https://nmdanmarkskirkerprod.blob.core.windows.net/files/Frederiksborg_2575-2598.pdf
+https://skuldelev-by.dk/sevaerdigheder/
+https://commons.wikimedia.org/wiki/File:Skuldelev_kirke.jpg
+
+Østergade 4A massing and frontage reference, photographs not included
+https://www.husmadsen.dk/ejendom/oestergade-4a--skuldelev--4050-skibby____44b8d8b0-f0d0-4e30-a718-578ddd1cd621
+
+Skuldelev Skole, Skuldelev Hallen, Football Field and Dagli'Brugsen Skuldelev
+architectural references (photographs not redistributed in public/):
+Styrelsen for Dataforsyning og Infrastruktur (SDFI), Skråfoto 2023
+https://skraafoto.dataforsyningen.dk/ (Danish open public-sector geodata terms)
+Public BBR / local records: https://www.dingeo.dk/ https://www.estate.dk/ https://skuldelev-by.dk/
+
+Optional baseline terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+https://doi.org/10.5270/ESA-c5d3d65

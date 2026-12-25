@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Skuldelev · Village Ride</title>
+    <script type="module" crossorigin src="./assets/index-roEZFcHe.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DF4jeQAJ.css">
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <header>
+      <svg
+        width="38"
+        height="38"
+        viewBox="0 0 40 40"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="10" cy="26" r="7" />
+        <circle cx="30" cy="26" r="7" />
+        <path
+          d="M10 26 16 15 21 26H10M21 26 26 15H16L14 11H11M30 26 25 10H30"
+        />
+      </svg>
+      <div>
+        <strong>Skuldelev</strong><small>ZEALAND &nbsp; / &nbsp; DENMARK</small>
+      </div>
+    </header>
+    <aside>
+      <canvas width="360" height="360" id="map"></canvas>
+      <div id="street">Loading…</div>
+    </aside>
+    <div id="dash">
+      <div class="dash-main">
+        <div><b id="speed">0</b> <span>km/h</span></div>
+        <div>
+          <small id="lap">LAP 01</small><span id="distance"></span
+          ><progress id="progress" max="1" value="0"></progress>
+        </div>
+      </div>
+      <div id="gear">
+        <div class="gear-head">
+          <small>GEAR</small>
+          <b id="gear-num">3</b><span>/7</span>
+        </div>
+        <div class="gear-controls">
+          <button
+            id="gear-down"
+            type="button"
+            title="Downshift (Q / Shift+Ctrl)"
+            aria-label="Downshift"
+          >
+            −
+          </button>
+          <div id="gear-bars" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span
+            ><span></span><span></span>
+          </div>
+          <button
+            id="gear-up"
+            type="button"
+            title="Upshift (E / Ctrl)"
+            aria-label="Upshift"
+          >
+            +
+          </button>
+        </div>
+      </div>
+    </div>
+    <nav>
+      <button id="mode" type="button" title="Switch mode (M)">Free Ride</button>
+      <div class="nav-row">
+        <button id="ride" disabled>Loading village…</button
+        ><button id="reset" title="Restart (R)" aria-label="Restart">↺</button>
+      </div>
+    </nav>
+    <section>
+      <kbd>WASD</kbd> Ride &nbsp;·&nbsp; <kbd>Ctrl</kbd> Gear &nbsp;·&nbsp;
+      <kbd>M</kbd> Mode &nbsp;·&nbsp; <kbd>Space</kbd> Cruise &nbsp;·&nbsp;
+      <kbd>R</kbd> Reset
+    </section>
+    <footer>
+      <a href="https://www.openstreetmap.org/copyright"
+        >© OpenStreetMap contributors</a
+      >
+      ·
+      <a
+        href="https://www.geodanmark.dk/home/vejledninger/vilkaar-for-data-anvendelse/"
+        >@geodanmark</a
+      >
+      · <a href="credits.txt" target="_blank">EcoDes-DK15 · Credits</a>
+    </footer>
+  </body>
+</html>
