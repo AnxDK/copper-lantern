@@ -2,13 +2,33 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#20382e" />
     <title>Skuldelev · Village Ride</title>
-    <script type="module" crossorigin src="./assets/index-CA-rZ9f6.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DYaWlSWE.css">
+    <script type="module" crossorigin src="./assets/index-BU9T7ywL.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-kc8RMkan.css">
   </head>
   <body>
     <canvas id="view"></canvas>
+    <div id="stick-steer" class="stick-zone" aria-hidden="true">
+      <div class="stick">
+        <span class="arrow left">◀</span><span class="arrow right">▶</span>
+        <div class="knob"></div>
+        <span class="stick-label">STEER</span>
+      </div>
+    </div>
+    <div id="stick-drive" class="stick-zone" aria-hidden="true">
+      <div class="stick">
+        <span class="arrow up">▲</span><span class="arrow down">▼</span>
+        <div class="knob"></div>
+        <span class="stick-label">PEDAL · BRAKE</span>
+      </div>
+    </div>
     <header>
       <svg
         width="38"
@@ -79,6 +99,15 @@
       <div class="nav-row">
         <button id="ride" disabled>Loading village…</button
         ><button id="reset" title="Restart (R)" aria-label="Restart">↺</button>
+        <button
+          id="fullscreen"
+          type="button"
+          title="Full screen"
+          aria-label="Full screen"
+          hidden
+        >
+          ⛶
+        </button>
       </div>
     </nav>
     <section>
@@ -87,12 +116,12 @@
       <kbd>R</kbd> Reset
     </section>
     <footer>
-      <a href="https://www.openstreetmap.org/copyright"
+      <a href="https://www.openstreetmap.org/copyright" target="_blank"
         >© OpenStreetMap contributors</a
       >
       ·
       <a
-        href="https://www.geodanmark.dk/home/vejledninger/vilkaar-for-data-anvendelse/"
+        href="https://www.geodanmark.dk/home/vejledninger/vilkaar-for-data-anvendelse/" target="_blank"
         >@geodanmark</a
       >
       · <a href="credits.txt" target="_blank">EcoDes-DK15 · Credits</a>
