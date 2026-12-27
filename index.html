@@ -10,11 +10,134 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="theme-color" content="#20382e" />
     <title>Skuldelev · Village Ride</title>
-    <script type="module" crossorigin src="./assets/index-BU9T7ywL.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-kc8RMkan.css">
+    <script type="module" crossorigin src="./assets/index-DwX04dQN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BOkchseO.css">
   </head>
   <body>
     <canvas id="view"></canvas>
+    <div id="menu" role="region" aria-label="Start menu" data-state="loading">
+<!-- menu-art -->
+<svg class="sea" viewBox="0 40 1200 470" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+<defs>
+<clipPath id="m-above"><rect x="-200" y="-100" width="1600" height="540"/></clipPath>
+<pattern id="m-slats" width="40" height="7" patternUnits="userSpaceOnUse"><rect width="40" height="3.6" fill="#fff"/></pattern>
+<mask id="m-broken" maskUnits="userSpaceOnUse" x="-100" y="440" width="1400" height="200"><rect x="-100" y="440" width="1400" height="200" fill="url(#m-slats)"/></mask>
+</defs>
+<circle class="moon" cx="968" cy="222" r="21"/>
+<path class="hill far" d="M-900 372C-640 352-500 298-300 306S-40 368 130 342S320 282 480 300S640 372 800 356S990 278 1120 290S1340 362 1500 336S1800 300 2100 348V440H-900Z"/>
+<path class="hill near" d="M-900 410C-700 390-520 370-380 384S-150 434 20 410S150 350 270 356S420 430 560 432L700 432C800 430 900 372 1040 372S1220 426 1360 412S1640 372 2100 404V440H-900Z"/>
+<path class="mist" d="M-420 392h260M-60 398h150M30 405h90M1170 390h190M1215 398h240M1560 384h260"/>
+<path class="water" d="M-900 440H2100V2400H-900Z"/>
+<g mask="url(#m-broken)"><g class="mirror"><use href="#m-hull" transform="matrix(1 0 0 -.55 0 682)"/></g></g>
+<g class="bob"><g clip-path="url(#m-above)">
+<g id="m-ship">
+<path class="m-sail" d="M388 104H806C836 160 860 228 840 290C720 318 500 318 406 292C418 228 408 162 388 104Z"/>
+<path class="m-band" d="M434.4 104Q455 201.9 441.7 299.7L484.9 305.5Q502.6 204.7 480.9 104ZM527.3 104Q553.1 206.6 533.6 309.3L586.2 311.1Q605.5 207.5 573.8 104ZM620.2 104Q658.8 207.5 640.6 310.9L695 308.7Q712.2 206.4 666.7 104ZM713.1 104Q764.6 204.3 747.7 304.5L796.6 298.3Q815.2 201.1 759.6 104Z" style="--a:0.72;--b:0.9"/>
+<path class="m-s" pathLength="1" d="M388 104H806C836 160 860 228 840 290C720 318 500 318 406 292C418 228 408 162 388 104Z" style="--a:0.68;--b:0.84"/>
+<path class="m-s m-thin" pathLength="1" d="M434.4 104Q455 201.9 441.7 299.7" style="--a:0.74;--b:0.86"/>
+<path class="m-s m-thin" pathLength="1" d="M480.9 104Q502.6 204.7 484.9 305.5" style="--a:0.752;--b:0.872"/>
+<path class="m-s m-thin" pathLength="1" d="M527.3 104Q553.1 206.6 533.6 309.3" style="--a:0.764;--b:0.884"/>
+<path class="m-s m-thin" pathLength="1" d="M573.8 104Q605.5 207.5 586.2 311.1" style="--a:0.776;--b:0.896"/>
+<path class="m-s m-thin" pathLength="1" d="M620.2 104Q658.8 207.5 640.6 310.9" style="--a:0.788;--b:0.908"/>
+<path class="m-s m-thin" pathLength="1" d="M666.7 104Q712.2 206.4 695 308.7" style="--a:0.8;--b:0.9199999999999999"/>
+<path class="m-s m-thin" pathLength="1" d="M713.1 104Q764.6 204.3 747.7 304.5" style="--a:0.812;--b:0.9319999999999999"/>
+<path class="m-s m-thin" pathLength="1" d="M759.6 104Q815.2 201.1 796.6 298.3" style="--a:0.824;--b:0.944"/>
+<path class="m-s" pathLength="1" d="M596 402L597 66M606 402L603 66" style="--a:0.58;--b:0.68"/>
+<path class="m-s" pathLength="1" d="M364 108Q600 92 828 108M366 101Q600 85 826 101M364 108L366 101M828 108L826 101" style="--a:0.64;--b:0.72"/>
+<path class="m-s" pathLength="1" d="M597 66Q600 58 603 66" style="--a:0.66;--b:0.7"/>
+<path class="m-s m-rope" pathLength="1" d="M600 68L1084 232" style="--a:0.86;--b:0.95"/>
+<path class="m-s m-rope" pathLength="1" d="M600 68L117 232" style="--a:0.87;--b:0.96"/>
+<path class="m-s m-rope" pathLength="1" d="M598 72L548 374M601 72L571 376" style="--a:0.88;--b:0.96"/>
+<path class="m-s m-rope" pathLength="1" d="M406 292L318 366M840 290L912 362" style="--a:0.89;--b:0.98"/>
+<path class="m-s m-rope" pathLength="1" d="M365 105L196 346M827 105L1010 342" style="--a:0.9;--b:0.99"/>
+<g id="m-hull">
+<path class="m-hull-fill" d="M121.4 312.4C317.4 391.9 882.6 391.9 1078.6 312.4L1078.6 312.4 1075.7 330.4 1071.8 347.2 1067.1 362.9 1061.5 377.4 1055 390.9 1047.5 403.3 1038.9 414.5 1029.3 424.7 1018.7 433.8 1006.9 441.8 994 448.7 979.9 454.6 964.6 459.4 948 463.2 930.2 466 911 467.7 905 468L295 468 289 467.7 269.8 466 252 463.2 235.4 459.4 220.1 454.6 206 448.7 193.1 441.8 181.3 433.8 170.7 424.7 161.1 414.5 152.5 403.3 145 390.9 138.5 377.4 132.9 362.9 128.2 347.2 124.3 330.4 121.4 312.4Z"/>
+<path class="m-s" pathLength="1" d="M187.1 437.9C335.1 458.8 864.9 458.8 1012.9 437.9" style="--a:0.14;--b:0.27"/>
+<path class="m-s m-lap" pathLength="1" d="M187.1 440.7C335.1 461.6 864.9 461.6 1012.9 440.7" style="--a:0.14;--b:0.27"/>
+<path class="m-rivets" d="M187.1 434.3C335.1 455.2 864.9 455.2 1012.9 434.3" style="--a:0.22000000000000003;--b:0.33"/>
+<path class="m-s" pathLength="1" d="M167.7 421.7C323.7 446.1 876.3 446.1 1032.3 421.7" style="--a:0.198;--b:0.328"/>
+<path class="m-s m-lap" pathLength="1" d="M167.7 424.5C323.7 448.9 876.3 448.9 1032.3 424.5" style="--a:0.198;--b:0.328"/>
+<path class="m-rivets" d="M167.7 418.1C323.7 442.5 876.3 442.5 1032.3 418.1" style="--a:0.278;--b:0.388"/>
+<path class="m-s" pathLength="1" d="M153.4 404.4C317.4 433.7 882.6 433.7 1046.6 404.4" style="--a:0.256;--b:0.386"/>
+<path class="m-s m-lap" pathLength="1" d="M153.4 407.2C317.4 436.5 882.6 436.5 1046.6 407.2" style="--a:0.256;--b:0.386"/>
+<path class="m-rivets" d="M153.4 400.8C317.4 430.1 882.6 430.1 1046.6 400.8" style="--a:0.336;--b:0.446"/>
+<path class="m-s" pathLength="1" d="M142.3 385.7C314.3 421.8 885.7 421.8 1057.7 385.7" style="--a:0.31400000000000006;--b:0.44400000000000006"/>
+<path class="m-s m-lap" pathLength="1" d="M142.3 388.5C314.3 424.6 885.7 424.6 1057.7 388.5" style="--a:0.31400000000000006;--b:0.44400000000000006"/>
+<path class="m-rivets" d="M142.3 382.1C314.3 418.2 885.7 418.2 1057.7 382.1" style="--a:0.3940000000000001;--b:0.504"/>
+<path class="m-s" pathLength="1" d="M133.4 364.4C313.4 410.8 886.6 410.8 1066.6 364.4" style="--a:0.372;--b:0.502"/>
+<path class="m-s m-lap" pathLength="1" d="M133.4 367.2C313.4 413.6 886.6 413.6 1066.6 367.2" style="--a:0.372;--b:0.502"/>
+<path class="m-rivets" d="M133.4 360.8C313.4 407.2 886.6 407.2 1066.6 360.8" style="--a:0.452;--b:0.562"/>
+<path class="m-s" pathLength="1" d="M126.5 340.6C314.5 400.6 885.5 400.6 1073.5 340.6" style="--a:0.43000000000000005;--b:0.56"/>
+<path class="m-s m-lap" pathLength="1" d="M126.5 343.4C314.5 403.4 885.5 403.4 1073.5 343.4" style="--a:0.43000000000000005;--b:0.56"/>
+<path class="m-rivets" d="M126.5 337C314.5 397 885.5 397 1073.5 337" style="--a:0.51;--b:0.6200000000000001"/>
+<path class="m-s m-rail" pathLength="1" d="M121.4 312.4C317.4 391.9 882.6 391.9 1078.6 312.4" style="--a:0.48800000000000004;--b:0.6180000000000001"/>
+<path class="m-s m-thin" pathLength="1" d="M121.4 317.4C317.4 396.9 882.6 396.9 1078.6 317.4" style="--a:0.508;--b:0.6380000000000001"/>
+<path class="m-ports" d="M266.6 373.8a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M310.6 378.6a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M354.6 382.4a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M398.6 385.4a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M442.6 387.7a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M486.6 389.4a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M530.6 390.5a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M574.6 391a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M618.6 391a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M662.6 390.5a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M706.6 389.4a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M750.6 387.7a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M794.6 385.4a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M838.6 382.4a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M882.6 378.6a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0M926.6 373.8a3.4 3 0 1 0 6.8 0a3.4 3 0 1 0-6.8 0" style="--a:0.6;--b:0.72"/>
+<path class="m-post" d="M905 468C1040 462 1084 388 1083 236C1083 218 1086 204 1096 196C1108 186 1127 190 1129 204C1130 216 1116 221 1111 213C1108 207 1114 202 1119 206C1117 196 1103 198 1100 208C1098 214 1098 222 1098 232C1104 392 1062 478 905 484"/>
+<path class="m-post" d="M905 468C1040 462 1084 388 1083 236C1083 218 1086 204 1096 196C1108 186 1127 190 1129 204C1130 216 1116 221 1111 213C1108 207 1114 202 1119 206C1117 196 1103 198 1100 208C1098 214 1098 222 1098 232C1104 392 1062 478 905 484" transform="matrix(-1 0 0 1 1200 0)"/>
+<path class="m-s m-stem" pathLength="1" d="M905 468C1040 462 1084 388 1083 236C1083 218 1086 204 1096 196C1108 186 1127 190 1129 204C1130 216 1116 221 1111 213C1108 207 1114 202 1119 206C1117 196 1103 198 1100 208C1098 214 1098 222 1098 232C1104 392 1062 478 905 484" style="--a:0;--b:0.2"/>
+<path class="m-s m-stem" pathLength="1" d="M905 468C1040 462 1084 388 1083 236C1083 218 1086 204 1096 196C1108 186 1127 190 1129 204C1130 216 1116 221 1111 213C1108 207 1114 202 1119 206C1117 196 1103 198 1100 208C1098 214 1098 222 1098 232C1104 392 1062 478 905 484" style="--a:0.02;--b:0.22" transform="matrix(-1 0 0 1 1200 0)"/>
+<path class="m-post" d="M222 316L228 315L243 384C252 410 262 444 259 470L240 472C233 446 232 414 236 386Z"/>
+<path class="m-s" pathLength="1" d="M222 316L228 315L243 384C252 410 262 444 259 470L240 472C233 446 232 414 236 386Z" style="--a:0.6;--b:0.72"/>
+<path class="m-s" pathLength="1" d="M224 327L196 337" style="--a:0.68;--b:0.74"/>
+<g class="m-shield" style="--a:0.88;--b:0.92"><circle cx="352" cy="361" r="15.5"/><circle cx="352" cy="361" r="4"/></g>
+<g class="m-shield" style="--a:0.887;--b:0.927"><circle cx="397.1" cy="365.1" r="15.5"/><circle cx="397.1" cy="365.1" r="4"/></g>
+<g class="m-shield" style="--a:0.894;--b:0.934"><circle cx="442.2" cy="368.3" r="15.5"/><circle cx="442.2" cy="368.3" r="4"/></g>
+<g class="m-shield" style="--a:0.901;--b:0.9410000000000001"><circle cx="487.3" cy="370.6" r="15.5"/><circle cx="487.3" cy="370.6" r="4"/></g>
+<g class="m-shield" style="--a:0.908;--b:0.9480000000000001"><circle cx="532.4" cy="372.2" r="15.5"/><circle cx="532.4" cy="372.2" r="4"/></g>
+<g class="m-shield" style="--a:0.915;--b:0.9550000000000001"><circle cx="577.5" cy="372.9" r="15.5"/><circle cx="577.5" cy="372.9" r="4"/></g>
+<g class="m-shield" style="--a:0.922;--b:0.9620000000000001"><circle cx="622.6" cy="372.9" r="15.5"/><circle cx="622.6" cy="372.9" r="4"/></g>
+<g class="m-shield" style="--a:0.929;--b:0.9690000000000001"><circle cx="667.7" cy="372.2" r="15.5"/><circle cx="667.7" cy="372.2" r="4"/></g>
+<g class="m-shield" style="--a:0.936;--b:0.9760000000000001"><circle cx="712.8" cy="370.6" r="15.5"/><circle cx="712.8" cy="370.6" r="4"/></g>
+<g class="m-shield" style="--a:0.943;--b:0.983"><circle cx="757.9" cy="368.3" r="15.5"/><circle cx="757.9" cy="368.3" r="4"/></g>
+<g class="m-shield" style="--a:0.95;--b:0.99"><circle cx="803" cy="365.1" r="15.5"/><circle cx="803" cy="365.1" r="4"/></g>
+</g>
+</g>
+<use class="ghost" href="#m-ship"/>
+</g></g>
+<path class="shore" d="M-900 440H150M196 440H1004M1050 440H2100"/>
+<g class="ripples">
+<path d="M-900 447h37M-806 447h23M-648 447h26M-509 447h44M-343 447h22M-201 447h49M-123 447h39M-36 447h36M49 447h51M129 447h43M208 447h51M311 447h36M417 447h42M504 447h14M614 447h16M747 447h48M835 447h37M993 447h34M1157 447h45M1243 447h39M1344 447h15M1436 447h49M1557 447h30M1684 447h27M1819 447h32M1956 447h24M2062 447h16M-825 460h43M-647 460h28M-460 460h21M-336 460h26M-259 460h40M-128 460h14M53 460h25M149 460h55M317 460h44M426 460h24M574 460h26M748 460h50M948 460h26M1134 460h25M1315 460h47M1448 460h16M1532 460h39M1694 460h32M1831 460h40M1901 460h17M1981 460h40M2096 460h17M-881 479h14M-661 479h38M-508 479h53M-295 479h63M-199 479h47M-6 479h62M70 479h33M292 479h30M416 479h38M600 479h29M777 479h61M872 479h33M976 479h27M1087 479h69M1195 479h31M1378 479h58M1579 479h28M1774 479h30M1986 479h60M-844 507h31M-574 507h80M-373 507h47M-247 507h34M-21 507h70M78 507h88M279 507h15M459 507h37M681 507h53M770 507h14M1006 507h73M1211 507h65M1468 507h57M1571 507h57M1846 507h27M2014 507h38M-858 546h23M-724 546h38M-435 546h16M-321 546h78M-147 546h61M-32 546h64M307 546h19M427 546h40M570 546h66M927 546h105M1107 546h79M1347 546h74M1498 546h27M1606 546h64M1866 546h88M2033 546h61M-868 603h55M-688 603h51M-457 603h60M-133 603h29M-46 603h145M384 603h21M625 603h103M711 603h38M785 603h51M932 603h93M1180 603h137M1642 603h78M1897 603h41M2003 603h130M2098 603h107"/>
+<path class="slow" d="M-876 453h17M-696 453h29M-508 453h16M-419 453h51M-306 453h22M-170 453h52M-72 453h18M30 453h36M134 453h16M294 453h41M422 453h48M583 453h28M673 453h44M860 453h47M941 453h29M1100 453h26M1184 453h16M1352 453h39M1441 453h26M1624 453h30M1805 453h46M1959 453h36M2082 453h50M-790 469h62M-639 469h33M-542 469h42M-338 469h37M-153 469h42M-61 469h29M28 469h36M158 469h47M322 469h17M528 469h29M653 469h60M827 469h58M1009 469h47M1193 469h27M1363 469h57M1481 469h18M1585 469h63M1784 469h36M1877 469h41M2050 469h26M-867 492h62M-724 492h17M-462 492h36M-259 492h37M-70 492h22M18 492h62M146 492h21M370 492h66M626 492h20M869 492h39M1121 492h37M1285 492h61M1421 492h75M1503 492h61M1588 492h43M1799 492h22M2054 492h20M-862 524h57M-759 524h41M-505 524h90M-397 524h86M-108 524h82M45 524h53M169 524h28M323 524h69M578 524h75M681 524h16M939 524h16M1153 524h24M1387 524h22M1570 524h36M1825 524h29M2019 524h85M-820 572h98M-592 572h79M-374 572h98M-142 572h120M-14 572h93M314 572h94M654 572h25M740 572h37M1095 572h110M1181 572h73M1423 572h79M1619 572h82M1818 572h33M1931 572h100M-898 640h53M-526 640h113M-68 640h150M189 640h59M487 640h138M623 640h158M866 640h154M1166 640h113M1614 640h21M1971 640h18"/>
+</g>
+</svg>
+<!-- /menu-art -->
+      <!-- tools/publish.mjs writes the build number here. -->
+      <p class="build">Build <span data-build>1.0</span></p>
+      <div class="masthead">
+        <h1>Skuldelev</h1>
+        <p>A bicycle ride beside Roskilde Fjord</p>
+      </div>
+      <div class="lore">
+        <p>Five Viking ships were sunk off Skuldelev around 1070 to block the fjord at Peberrenden. Raised in 1962, they are now in the Viking Ship Museum in Roskilde.</p>
+        <p class="note">Illustration, not a reconstruction</p>
+      </div>
+      <div class="dock">
+        <div class="load" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <b class="pct">0%</b>
+          <span class="status">Loading the ride</span>
+        </div>
+        <div class="actions" role="group" aria-label="Choose how to begin">
+          <button type="button" data-action="free"><b>Free Roam</b><span>Ride where you like</span></button>
+          <button type="button" data-action="cruise"><b>Cruise Tour</b><span>A guided lap, pedalling for you</span></button>
+          <button type="button" data-action="tutorial"><b>Tutorial</b><span>Learn the controls</span></button>
+          <button type="button" data-action="settings" class="quiet"><b>Settings</b></button>
+        </div>
+        <div class="fail" role="alert" hidden>
+          <p><b>The ride could not be loaded.</b> <span>Check your connection, then try again.</span></p>
+          <button type="button" onclick="location.reload()">Reload</button>
+        </div>
+      </div>
+      <script>
+        // The app script itself may fail to arrive; say so instead of waiting at 0%.
+        addEventListener("error", function (e) {
+          if (e.target.tagName !== "SCRIPT") return;
+          var menu = document.getElementById("menu");
+          menu.dataset.state = "failed";
+          menu.querySelector(".fail").hidden = false;
+        }, true);
+      </script>
+    </div>
     <div id="stick-steer" class="stick-zone" aria-hidden="true">
       <div class="stick">
         <span class="arrow left">◀</span><span class="arrow right">▶</span>
@@ -31,14 +154,15 @@
     </div>
     <header>
       <svg
-        width="38"
-        height="38"
+        width="24"
+        height="24"
         viewBox="0 0 40 40"
         fill="none"
         stroke="currentColor"
-        stroke-width="2.2"
+        stroke-width="2.6"
         stroke-linecap="round"
         stroke-linejoin="round"
+        aria-hidden="true"
       >
         <circle cx="10" cy="26" r="7" />
         <circle cx="30" cy="26" r="7" />
@@ -46,11 +170,24 @@
           d="M10 26 16 15 21 26H10M21 26 26 15H16L14 11H11M30 26 25 10H30"
         />
       </svg>
-      <div>
-        <strong>Skuldelev</strong><small>ZEALAND &nbsp; / &nbsp; DENMARK</small>
-      </div>
+      <strong>Skuldelev</strong>
     </header>
     <aside>
+      <button
+        id="map-toggle"
+        type="button"
+        aria-expanded="true"
+        aria-controls="map"
+        aria-label="Fold map"
+        title="Fold map"
+      >
+        <svg class="icon when-open" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 12h12" />
+        </svg>
+        <svg class="icon when-folded" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20ZM9 4v13.5M15 6.5V20" />
+        </svg>
+      </button>
       <canvas width="360" height="360" id="map"></canvas>
       <div id="street">Loading…</div>
     </aside>
@@ -65,64 +202,114 @@
           </div>
         </div>
       </div>
-      <div id="gear">
-        <div class="gear-head">
-          <small>GEAR</small>
-          <b id="gear-num">3</b><span>/7</span>
-        </div>
-        <div class="gear-controls">
-          <button
-            id="gear-down"
-            type="button"
-            title="Downshift (Q / Shift+Ctrl)"
-            aria-label="Downshift"
-          >
-            −
-          </button>
+    </div>
+    <nav>
+      <button
+        id="ride"
+        class="icon-btn"
+        type="button"
+        aria-label="Loading village"
+        title="Loading village"
+        disabled
+      >
+        <svg class="icon solid when-paused" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M8 5.5v13l11-6.5Z" />
+        </svg>
+        <svg class="icon solid when-riding" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M7 5h3.5v14H7ZM13.5 5H17v14h-3.5Z" />
+        </svg>
+      </button>
+      <button
+        id="reset"
+        class="icon-btn"
+        type="button"
+        title="Restart (R)"
+        aria-label="Restart"
+      >
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12a7 7 0 1 0 2.2-5.1M5 4v4h4" />
+        </svg>
+      </button>
+      <button
+        id="fullscreen"
+        class="icon-btn"
+        type="button"
+        title="Full screen"
+        aria-label="Full screen"
+        hidden
+      >
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" />
+        </svg>
+      </button>
+      <button
+        id="settings"
+        class="icon-btn"
+        type="button"
+        title="Settings"
+        aria-label="Settings"
+        aria-haspopup="dialog"
+      >
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 7h9M19 7h1M4 17h1M11 17h9" />
+          <circle cx="16" cy="7" r="3" />
+          <circle cx="8" cy="17" r="3" />
+        </svg>
+      </button>
+    </nav>
+    <div id="dock">
+      <div id="gear" role="group" aria-label="Gears" hidden>
+        <button
+          id="gear-down"
+          type="button"
+          title="Downshift (Q / Shift+Ctrl)"
+          aria-label="Downshift"
+        >
+          −
+        </button>
+        <div class="gear-read">
+          <div class="gear-head">
+            <small>GEAR</small>
+            <b id="gear-num">3</b><span>/7</span>
+          </div>
           <div id="gear-bars" aria-hidden="true">
             <span></span><span></span><span></span><span></span><span></span
             ><span></span><span></span>
           </div>
-          <button
-            id="gear-up"
-            type="button"
-            title="Upshift (E / Ctrl)"
-            aria-label="Upshift"
-          >
-            +
-          </button>
         </div>
-      </div>
-    </div>
-    <nav>
-      <button id="mode" type="button" title="Switch mode (M)">Free Ride</button>
-      <div class="nav-row">
-        <button id="ride" disabled>Loading village…</button
-        ><button id="reset" title="Restart (R)" aria-label="Restart">↺</button>
         <button
-          id="fullscreen"
+          id="gear-up"
           type="button"
-          title="Full screen"
-          aria-label="Full screen"
-          hidden
+          title="Upshift (E / Ctrl)"
+          aria-label="Upshift"
         >
-          ⛶
+          +
         </button>
       </div>
-    </nav>
-    <section>
-      <kbd>WASD</kbd> Ride &nbsp;·&nbsp; <kbd>Ctrl</kbd> Gear &nbsp;·&nbsp;
-      <kbd>M</kbd> Mode &nbsp;·&nbsp; <kbd>Space</kbd> Cruise &nbsp;·&nbsp;
-      <kbd>R</kbd> Reset
-    </section>
+      <button
+        id="mode"
+        type="button"
+        role="switch"
+        aria-checked="false"
+        aria-label="Free Roam mode"
+        title="Cruise / Free Roam (M)"
+      >
+        <span>Cruise</span><span>Free Roam</span>
+      </button>
+    </div>
     <footer>
       <a href="https://www.openstreetmap.org/copyright" target="_blank"
-        >© OpenStreetMap contributors</a
+        >© OpenStreetMap</a
       >
       ·
       <a
-        href="https://www.geodanmark.dk/home/vejledninger/vilkaar-for-data-anvendelse/" target="_blank"
+        href="https://www.geodanmark.dk/home/vejledninger/vilkaar-for-data-anvendelse/"
+        target="_blank"
         >@geodanmark</a
+      >
+      ·
+      <a href="https://dataforsyningen.dk/" target="_blank"
+        >Klimadatastyrelsen (DHM/BBR/Skråfoto/Ortofoto)</a
       >
       · <a href="credits.txt" target="_blank">EcoDes-DK15 · Credits</a>
     </footer>

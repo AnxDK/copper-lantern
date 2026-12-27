@@ -8,20 +8,32 @@ https://doi.org/10.5281/zenodo.5752926 (CC BY 4.0).
 resampled to local grid and converted from centimetres to metres DVR90.
 https://essd.copernicus.org/articles/14/823/2022/
 
-Roof outlines /buildings.json, vegetation and boundaries /planting.json
-and junctions /junctions.json and estimated main road widths adapted
-from @geodanmark, CC BY 4.0.
+Roof outlines /buildings.json, vegetation and boundaries /planting.json,
+junctions and road metadata /junctions.json, and estimated main road widths
+adapted from @geodanmark, CC BY 4.0.
 https://www.geodanmark.dk/home/vejledninger/vilkaar-for-data-anvendelse/
-Via Geoinfo, GeoDanmark Vektor Bygning, retrieved 2026-12-24.
-https://www.arcgis.com/home/item.html?id=d90c89b69cb34502855c4fa473d668c0
-Filtered, translated to local coordinates, selected roof elevations estimated.
-GeoDanmark Vektor via Geoinfo, retrieved 2026-12-24, clipped to the study area.
+Via Geoinfo, GeoDanmark Vektor (active, retrieved 2026-12-26), clipped to the study area:
+Bygning https://www.arcgis.com/home/item.html?id=d90c89b69cb34502855c4fa473d668c0
+  (filtered, translated to local coordinates, selected roof elevations measured)
 Træ https://www.arcgis.com/home/item.html?id=9851069a3b564d169490874461ad7b0b
 Trægruppe https://www.arcgis.com/home/item.html?id=3b0679f94f1246e29f69bcdbb00d5355
 Skov https://www.arcgis.com/home/item.html?id=f03638d81e9a4737a45ceb7bb134318e
 Hegn https://www.arcgis.com/home/item.html?id=298f6330acc34bb98d867fa4bd50be6a
 Vejkant https://www.arcgis.com/home/item.html?id=e6dd64a445dd4ceabf4ad26c0ae98da0
+Vejmidte (layer 19) and Brønddæksel (layer 5) — active road classes and drain points.
+GeoDanmark Ortofoto Forår (12.5 cm, CC BY 4.0) — supported optional tile enrichment
+  (not yet cached in this build; deterministic GeoDanmark Vektor fallback active).
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Klimadatastyrelsen (formerly SDFE/SDFI), Danish open public-sector data (CC BY 4.0):
+https://dataforsyningen.dk/ / https://datafordeler.dk/
+- DHM/Punktsky (LiDAR LAZ, EPSG:25832 + DVR90) — pipeline ready for optional key/tile
+  enrichment (deterministic roof fallback active where tiles are not yet cached).
+- BBR (Bygnings- og Boligregistret) via Datafordeleren GraphQL v3
+  (https://graphql.datafordeler.dk/BBR/v3) — pipeline ready for optional API key
+  enrichment (deterministic BBR material/use fallback active where cache is absent).
+- Skråfoto oblique imagery (STAC API v1.0) — pipeline ready for optional token/VLM
+  enrichment (deterministic Danish facade fallback active where VLM cache is absent).
 
 Local materials and sky from Poly Haven, CC0 https://polyhaven.com/license
 https://polyhaven.com/a/asphalt_01
@@ -31,6 +43,10 @@ https://polyhaven.com/a/red_brick
 https://polyhaven.com/a/roof_tiles
 https://polyhaven.com/a/white_plaster_02
 https://polyhaven.com/a/weathered_brown_planks
+https://polyhaven.com/a/roof_slates_02
+https://polyhaven.com/a/reed_roof_04
+https://polyhaven.com/a/cobblestone_05
+https://polyhaven.com/a/concrete_tiles_02
 https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
 
 Skuldelev Kirke is an original, approximate reconstruction. References
