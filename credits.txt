@@ -35,15 +35,13 @@ https://dataforsyningen.dk/ / https://datafordeler.dk/
 - Skråfoto oblique imagery (STAC API v1.0) — pipeline ready for optional token/VLM
   enrichment (deterministic Danish facade fallback active where VLM cache is absent).
 
-Mapillary street photos from 2015–16, and a few from 2020, by contributor neogeografen,
-and one 2023 photo on Løvekær by contributor Bholdet2023,
-CC BY-SA 4.0. Used to record visible facts about houses on Vestergade, Østergade, Gadekærsvej, Sølvkærvej, Havrevænget, Rugvænget, Løvekær, Møllevænget,
-Kildevej and Møllehøj (records/, with image ids).
-The Møllehøj comparison also uses a May 2016 photo by valteris on Mapillary (CC BY-SA 4.0).
-https://www.mapillary.com/app/user/valteris
-The photos themselves are not included and are not used as textures.
-https://www.mapillary.com/app/user/neogeografen
+Mapillary street photos, most of them from 2015–16, CC BY-SA 4.0. Used to record visible
+facts about the houses of Skuldelev (records/, with image ids) and to compare them.
+The photos themselves are not included and are not used as textures. By contributors:
 https://www.mapillary.com/app/user/Bholdet2023
+https://www.mapillary.com/app/user/neogeografen
+https://www.mapillary.com/app/user/stranger
+https://www.mapillary.com/app/user/valteris
 https://www.mapillary.com/
 https://creativecommons.org/licenses/by-sa/4.0/
 
