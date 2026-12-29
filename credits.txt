@@ -36,10 +36,12 @@ https://dataforsyningen.dk/ / https://datafordeler.dk/
   enrichment (deterministic Danish facade fallback active where VLM cache is absent).
 
 Mapillary street photos from 2015–16, and a few from 2020, by contributor neogeografen,
-CC BY-SA 4.0. Used to record visible facts about houses on Vestergade, Østergade, Gadekærsvej and Sølvkærvej
-(records/, with image ids).
+and one 2023 photo on Løvekær by contributor Bholdet2023,
+CC BY-SA 4.0. Used to record visible facts about houses on Vestergade, Østergade, Gadekærsvej, Sølvkærvej, Havrevænget, Rugvænget, Løvekær, Møllevænget
+and Kildevej (records/, with image ids).
 The photos themselves are not included and are not used as textures.
 https://www.mapillary.com/app/user/neogeografen
+https://www.mapillary.com/app/user/Bholdet2023
 https://www.mapillary.com/
 https://creativecommons.org/licenses/by-sa/4.0/
 
